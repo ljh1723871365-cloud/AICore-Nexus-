@@ -28,3 +28,19 @@ hs_err_pid*
 replay_pid*
 
 # End of https://www.toptal.com/developers/gitignore/api/java
+
+# 忽略所有操作系统的隐藏文件
+.DS_Store
+*.log
+*.tmp
+
+# 忽略敏感的环境变量文件
+.env
+*.env.local
+
+
+# 忽略后端依赖 (示例)
+# 如果是 Java (Maven/Gradle)
+backend/target/
+backend/build/
+
